@@ -33,7 +33,7 @@ The language is always set by the project's spell check setting. The automatic l
 of macOS is not used. Words you add to the project dictionary are stored in the project, just like
 on the other platforms, and are not added to the system's list of learned words.
 
-
+If the custom language doesn't appear automatically, go to System Settings > Keyboard. In the Text Input section, click Edit (Input Sources). Expand the Spelling menu, scroll to the bottom of the list and choose Set Up. Make sure the new language is selected.
 Windows
 =======
 
