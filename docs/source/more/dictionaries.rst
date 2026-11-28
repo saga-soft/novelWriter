@@ -27,7 +27,7 @@ install. The available spell check languages are the ones provided by macOS.
 
 macOS ships with dictionaries for a number of languages. If your language is missing, you can add
 Hunspell dictionaries yourself by copying the ``.aff`` and ``.dic`` files into the folder
-``~/Library/Spelling``. You may have to restart novelWriter before the new language shows up.
+``~/Library/Spelling``. You may have to restart your Mac before the new language shows up.
 
 The language is always set by the project's spell check setting. The automatic language detection
 of macOS is not used. Words you add to the project dictionary are stored in the project, just like
