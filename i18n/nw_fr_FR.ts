@@ -101,7 +101,7 @@
     <message>
       <location filename="../novelwriter/manuscript/buildsettings.py"/>
       <source>Insert note root folder labels as titles</source>
-      <translation type="unfinished"/>
+      <translation>Insérer les étiquettes des racines de notes en tant que titres</translation>
     </message>
     <message>
       <location filename="../novelwriter/manuscript/buildsettings.py"/>
@@ -121,7 +121,7 @@
     <message>
       <location filename="../novelwriter/manuscript/buildsettings.py"/>
       <source>Tab size</source>
-      <translation type="unfinished"/>
+      <translation>Taille de la tabulation</translation>
     </message>
     <message>
       <location filename="../novelwriter/manuscript/buildsettings.py"/>
@@ -176,7 +176,7 @@
     <message>
       <location filename="../novelwriter/manuscript/buildsettings.py"/>
       <source>Show status label under headings</source>
-      <translation type="unfinished"/>
+      <translation>Montrer l'étiquette d'état sous les titres</translation>
     </message>
     <message>
       <location filename="../novelwriter/manuscript/buildsettings.py"/>
@@ -236,7 +236,7 @@
     <message>
       <location filename="../novelwriter/manuscript/buildsettings.py"/>
       <source>List</source>
-      <translation type="unfinished">Liste</translation>
+      <translation>Liste</translation>
     </message>
     <message>
       <location filename="../novelwriter/manuscript/buildsettings.py"/>
@@ -266,27 +266,27 @@
     <message>
       <location filename="../novelwriter/manuscript/buildsettings.py"/>
       <source>Top and bottom margins</source>
-      <translation type="unfinished"/>
+      <translation>Marges dessus et dessous</translation>
     </message>
     <message>
       <location filename="../novelwriter/manuscript/buildsettings.py"/>
       <source>Left and right margins</source>
-      <translation type="unfinished"/>
+      <translation>Marges à gauche et à droite</translation>
     </message>
     <message>
       <location filename="../novelwriter/manuscript/buildsettings.py"/>
       <source>Inner and outer margins</source>
-      <translation type="unfinished"/>
+      <translation>Marges intérieure et extérieure</translation>
     </message>
     <message>
       <location filename="../novelwriter/manuscript/buildsettings.py"/>
       <source>Gutter margin</source>
-      <translation type="unfinished"/>
+      <translation>Marge de gouttière</translation>
     </message>
     <message>
       <location filename="../novelwriter/manuscript/buildsettings.py"/>
       <source>Double-sided pages</source>
-      <translation type="unfinished"/>
+      <translation>Pages recto verso</translation>
     </message>
     <message>
       <location filename="../novelwriter/manuscript/buildsettings.py"/>
@@ -301,7 +301,7 @@
     <message>
       <location filename="../novelwriter/manuscript/buildsettings.py"/>
       <source>Page header for even pages</source>
-      <translation type="unfinished"/>
+      <translation>En-tête des pages paires</translation>
     </message>
     <message>
       <location filename="../novelwriter/manuscript/buildsettings.py"/>
@@ -316,12 +316,12 @@
     <message>
       <location filename="../novelwriter/manuscript/buildsettings.py"/>
       <source>EPUB Options</source>
-      <translation type="unfinished"/>
+      <translation>Options pour EPUB</translation>
     </message>
     <message>
       <location filename="../novelwriter/manuscript/buildsettings.py"/>
       <source>Nested table of contents</source>
-      <translation type="unfinished"/>
+      <translation>Table des matières imbriquée</translation>
     </message>
     <message>
       <location filename="../novelwriter/manuscript/buildsettings.py"/>
@@ -655,12 +655,12 @@
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>Note</source>
-      <translation type="unfinished">Note</translation>
+      <translation>Note</translation>
     </message>
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>Story Structure</source>
-      <translation type="unfinished"/>
+      <translation>Structure du récit</translation>
     </message>
     <message>
       <location filename="../novelwriter/constants.py"/>
@@ -715,12 +715,12 @@
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>Saved</source>
-      <translation type="unfinished"/>
+      <translation>Enregistré</translation>
     </message>
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>Unsaved</source>
-      <translation type="unfinished"/>
+      <translation>Non sauvegardé</translation>
     </message>
     <message>
       <location filename="../novelwriter/constants.py"/>
@@ -745,7 +745,7 @@
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>Missing Auto-Replace Keys</source>
-      <translation type="unfinished"/>
+      <translation>Clés de remplacement automatique manquantes</translation>
     </message>
     <message>
       <location filename="../novelwriter/constants.py"/>
@@ -1095,17 +1095,17 @@
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>No Break</source>
-      <translation type="unfinished"/>
+      <translation>Pas de saut</translation>
     </message>
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>Any Page</source>
-      <translation type="unfinished"/>
+      <translation>Toutes les pages</translation>
     </message>
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>Odd Page</source>
-      <translation type="unfinished"/>
+      <translation>Pages impaires</translation>
     </message>
     <message>
       <location filename="../novelwriter/constants.py"/>
@@ -1332,12 +1332,12 @@
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>Show Tabs and Spaces</source>
-      <translation type="unfinished"/>
+      <translation>Montrer les tabulations et les espaces</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>Show Line Endings</source>
-      <translation type="unfinished"/>
+      <translation>Montrer les fins de ligne</translation>
     </message>
   </context>
   <context>
@@ -1536,7 +1536,7 @@
     <message>
       <location filename="../novelwriter/editor/editor.py"/>
       <source>Spell checking requires the package {0}. It does not appear to be installed.</source>
-      <translation type="unfinished"/>
+      <translation>La vérification orthographique requiert le paquet {0}. Celui-ci ne semble pas installé.</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/editor.py"/>
@@ -1589,52 +1589,52 @@
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>Show/Hide Viewer Panel</source>
-      <translation type="unfinished">Afficher/Masquer le panneau de visualisation</translation>
+      <translation>Afficher/Masquer le panneau de visualisation</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>Options</source>
-      <translation type="unfinished">Options</translation>
+      <translation>Options</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>Zoom Out</source>
-      <translation type="unfinished">Zoom Arrière</translation>
+      <translation>Zoom Arrière</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>Reset Zoom</source>
-      <translation type="unfinished">Réinitialisation du zoom</translation>
+      <translation>Réinitialisation du zoom</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>Zoom In</source>
-      <translation type="unfinished">Zoom Avant</translation>
+      <translation>Zoom Avant</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>Selected: {0}</source>
-      <translation type="unfinished">Sélectionné: {0}</translation>
+      <translation>Sélectionné: {0}</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>NORMAL</source>
-      <translation type="unfinished">NORMAL</translation>
+      <translation>NORMAL</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>INSERT</source>
-      <translation type="unfinished">INSÉRER</translation>
+      <translation>INSERTION</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>VISUAL</source>
-      <translation type="unfinished">VISUEL</translation>
+      <translation>VISUEL</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>V-LINE</source>
-      <translation type="unfinished">V-LINE</translation>
+      <translation>V-LINE</translation>
     </message>
   </context>
   <context>
@@ -1642,12 +1642,12 @@
     <message>
       <location filename="../novelwriter/editor/header.py"/>
       <source>Outline</source>
-      <translation type="unfinished">Plan</translation>
+      <translation>Plan</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/header.py"/>
       <source>Close</source>
-      <translation type="unfinished">Fermer</translation>
+      <translation>Fermer</translation>
     </message>
   </context>
   <context>
@@ -1691,27 +1691,27 @@
     <message>
       <location filename="../novelwriter/editor/docpanes.py"/>
       <source>Please open a document to import the text file into.</source>
-      <translation type="unfinished">Veuillez ouvrir un document dans lequel sera importé le texte.</translation>
+      <translation>Veuillez ouvrir un document pour y importer le texte.</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/docpanes.py"/>
       <source>Import File</source>
-      <translation type="unfinished">Importer un fichier</translation>
+      <translation>Importer un fichier</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/docpanes.py"/>
       <source>Could not read file. The file must be an existing text file.</source>
-      <translation type="unfinished">Lecture du fichier impossible. Il faut un fichier texte existant.</translation>
+      <translation>Lecture du fichier impossible. Il faut un fichier texte existant.</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/docpanes.py"/>
       <source>Importing the file will overwrite the current content of the document. Do you want to proceed?</source>
-      <translation type="unfinished">Le contenu du fichier importé va remplacer le contenu actuel du document. Faut-il continuer ?</translation>
+      <translation>Le contenu du fichier importé va remplacer le contenu actuel du document. Faut-il continuer ?</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/docpanes.py"/>
       <source>Could not find the reference for tag '{0}'. It either doesn't exist, or the index is out of date. The index can be updated from the Tools menu, or by pressing {1}.</source>
-      <translation type="unfinished">La référence pour l'étiquette {0} n'a pas été trouvée. Soit elle n'existe pas, soit l'index n'est pas à jour. L'index peut être mis à jour depuis le menu des Outils, ou en appuyant sur {1}.</translation>
+      <translation>La référence pour l'étiquette {0} n'a pas été trouvée. Soit elle n'existe pas, soit l'index n'est pas à jour. L'index peut être mis à jour depuis le menu des Outils, ou en appuyant sur {1}.</translation>
     </message>
   </context>
   <context>
@@ -1792,7 +1792,7 @@
     <message>
       <location filename="../novelwriter/editor/edittoolbar.py"/>
       <source>Markdown Link</source>
-      <translation type="unfinished"/>
+      <translation>Lien Markdown</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/edittoolbar.py"/>
@@ -1832,27 +1832,27 @@
     <message>
       <location filename="../novelwriter/editor/edittoolbar.py"/>
       <source>Format as Bullet List</source>
-      <translation type="unfinished"/>
+      <translation>Mettre sous forme de liste à puces</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/edittoolbar.py"/>
       <source>Format as Numbered List</source>
-      <translation type="unfinished"/>
+      <translation>Mettre sous forme de liste numérotée</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/edittoolbar.py"/>
       <source>Align Left</source>
-      <translation type="unfinished">Aligner à gauche</translation>
+      <translation>Aligner à gauche</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/edittoolbar.py"/>
       <source>Align Centre</source>
-      <translation type="unfinished">Aligner au centre</translation>
+      <translation>Centrer</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/edittoolbar.py"/>
       <source>Align Right</source>
-      <translation type="unfinished">Aligner à droite</translation>
+      <translation>Aligner à droite</translation>
     </message>
   </context>
   <context>
@@ -1875,7 +1875,7 @@
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>Enable First Line Indent for Novel Documents</source>
-      <translation type="unfinished"/>
+      <translation>Activer l'indentation de la première ligne pour les documents de l'œuvre</translation>
     </message>
   </context>
   <context>
@@ -1965,17 +1965,17 @@
     <message>
       <location filename="../novelwriter/dialogs/editlink.py"/>
       <source>Link</source>
-      <translation type="unfinished"/>
+      <translation>Lien</translation>
     </message>
     <message>
       <location filename="../novelwriter/dialogs/editlink.py"/>
       <source>Link Text</source>
-      <translation type="unfinished"/>
+      <translation>Texte du lien</translation>
     </message>
     <message>
       <location filename="../novelwriter/dialogs/editlink.py"/>
       <source>URL</source>
-      <translation type="unfinished"/>
+      <translation>URL</translation>
     </message>
   </context>
   <context>
@@ -2152,7 +2152,7 @@
     <message>
       <location filename="../novelwriter/gui/mainmenu.py"/>
       <source>Delete Item</source>
-      <translation>Supprimer cet élément</translation>
+      <translation>Supprimer l'élément</translation>
     </message>
     <message>
       <location filename="../novelwriter/gui/mainmenu.py"/>
@@ -2172,7 +2172,7 @@
     <message>
       <location filename="../novelwriter/gui/mainmenu.py"/>
       <source>Open Document</source>
-      <translation>Ouvrir ce document</translation>
+      <translation>Ouvrir un document</translation>
     </message>
     <message>
       <location filename="../novelwriter/gui/mainmenu.py"/>
@@ -2187,7 +2187,7 @@
     <message>
       <location filename="../novelwriter/gui/mainmenu.py"/>
       <source>View Document</source>
-      <translation>Afficher ce document</translation>
+      <translation>Afficher le document</translation>
     </message>
     <message>
       <location filename="../novelwriter/gui/mainmenu.py"/>
@@ -2257,7 +2257,7 @@
     <message>
       <location filename="../novelwriter/gui/mainmenu.py"/>
       <source>Go to Tree View</source>
-      <translation>Aller à la vue arborescence</translation>
+      <translation>Aller à la vue arborescente</translation>
     </message>
     <message>
       <location filename="../novelwriter/gui/mainmenu.py"/>
@@ -2267,12 +2267,12 @@
     <message>
       <location filename="../novelwriter/gui/mainmenu.py"/>
       <source>Go to Story View</source>
-      <translation type="unfinished"/>
+      <translation>Aller à la vue d'ensemble</translation>
     </message>
     <message>
       <location filename="../novelwriter/gui/mainmenu.py"/>
       <source>Show/Hide Tree View</source>
-      <translation type="unfinished"/>
+      <translation>Montrer/Cacher la vue arborescente</translation>
     </message>
     <message>
       <location filename="../novelwriter/gui/mainmenu.py"/>
@@ -2392,7 +2392,7 @@
     <message>
       <location filename="../novelwriter/gui/mainmenu.py"/>
       <source>White Spaces</source>
-      <translation>Espaces blancs</translation>
+      <translation>Espaces</translation>
     </message>
     <message>
       <location filename="../novelwriter/gui/mainmenu.py"/>
@@ -2412,12 +2412,12 @@
     <message>
       <location filename="../novelwriter/gui/mainmenu.py"/>
       <source>En Space</source>
-      <translation type="unfinished"/>
+      <translation>Espace demi-cadratin</translation>
     </message>
     <message>
       <location filename="../novelwriter/gui/mainmenu.py"/>
       <source>Em Space</source>
-      <translation type="unfinished"/>
+      <translation>Espace cadratin</translation>
     </message>
     <message>
       <location filename="../novelwriter/gui/mainmenu.py"/>
@@ -2552,7 +2552,7 @@
     <message>
       <location filename="../novelwriter/gui/mainmenu.py"/>
       <source>Link</source>
-      <translation type="unfinished"/>
+      <translation>Lien</translation>
     </message>
     <message>
       <location filename="../novelwriter/gui/mainmenu.py"/>
@@ -2642,12 +2642,12 @@
     <message>
       <location filename="../novelwriter/gui/mainmenu.py"/>
       <source>Bullet List</source>
-      <translation type="unfinished"/>
+      <translation>Liste à puces</translation>
     </message>
     <message>
       <location filename="../novelwriter/gui/mainmenu.py"/>
       <source>Numbered List</source>
-      <translation type="unfinished"/>
+      <translation>Liste numérotée</translation>
     </message>
     <message>
       <location filename="../novelwriter/gui/mainmenu.py"/>
@@ -2707,7 +2707,7 @@
     <message>
       <location filename="../novelwriter/gui/mainmenu.py"/>
       <source>Replace Next</source>
-      <translation>Remplacer le prochain</translation>
+      <translation>Remplacer à nouveau</translation>
     </message>
     <message>
       <location filename="../novelwriter/gui/mainmenu.py"/>
@@ -2732,7 +2732,7 @@
     <message>
       <location filename="../novelwriter/gui/mainmenu.py"/>
       <source>Re-Run Spell Check</source>
-      <translation>Réeffectuer la vérification orthographique</translation>
+      <translation>Relancer la vérification orthographique</translation>
     </message>
     <message>
       <location filename="../novelwriter/gui/mainmenu.py"/>
@@ -2913,7 +2913,7 @@
     <message>
       <location filename="../novelwriter/manuscript/manuscript.py"/>
       <source>Problems</source>
-      <translation type="unfinished"/>
+      <translation>Problèmes</translation>
     </message>
     <message>
       <location filename="../novelwriter/manuscript/manuscript.py"/>
@@ -3039,7 +3039,7 @@
     <message>
       <location filename="../novelwriter/gui/noveltree.py"/>
       <source>Include Sub-Heading Counts</source>
-      <translation type="unfinished"/>
+      <translation>Inclure les totaux des sous-titres</translation>
     </message>
     <message>
       <location filename="../novelwriter/gui/noveltree.py"/>
@@ -3065,17 +3065,17 @@
     <message>
       <location filename="../novelwriter/story/outline.py"/>
       <source>Outline View Settings</source>
-      <translation type="unfinished"/>
+      <translation>Réglages de la vue hiérarchique</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/outline.py"/>
       <source>Content</source>
-      <translation type="unfinished"/>
+      <translation>Contenu</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/outline.py"/>
       <source>General</source>
-      <translation type="unfinished">Général</translation>
+      <translation>Général</translation>
     </message>
   </context>
   <context>
@@ -3183,17 +3183,17 @@
     <message>
       <location filename="../novelwriter/dialogs/preferences.py"/>
       <source>If off, only shows novel word count.</source>
-      <translation type="unfinished"/>
+      <translation>Si désactivé, ne montrer que le total de mots de l'œuvre.</translation>
     </message>
     <message>
       <location filename="../novelwriter/dialogs/preferences.py"/>
       <source>Force right-to-left layout</source>
-      <translation type="unfinished"/>
+      <translation>Forcer la disposition de droite à gauche</translation>
     </message>
     <message>
       <location filename="../novelwriter/dialogs/preferences.py"/>
       <source>If off, layout direction is determined by the display language.</source>
-      <translation type="unfinished"/>
+      <translation>Si désactivé, le sens de la disposition est déterminé par la langue d'affichage.</translation>
     </message>
     <message>
       <location filename="../novelwriter/dialogs/preferences.py"/>
@@ -3228,27 +3228,27 @@
     <message>
       <location filename="../novelwriter/dialogs/preferences.py"/>
       <source>Hides the entire document footer.</source>
-      <translation type="unfinished"/>
+      <translation>Cache entièrement le pied de page du document.</translation>
     </message>
     <message>
       <location filename="../novelwriter/dialogs/preferences.py"/>
       <source>Minimal document header in "Focus Mode"</source>
-      <translation type="unfinished"/>
+      <translation>En-tête de document minimal en "mode sans distraction"</translation>
     </message>
     <message>
       <location filename="../novelwriter/dialogs/preferences.py"/>
       <source>Hides the title and most buttons.</source>
-      <translation type="unfinished"/>
+      <translation>Cache le titre et la plupart des boutons.</translation>
     </message>
     <message>
       <location filename="../novelwriter/dialogs/preferences.py"/>
       <source>Show writing goal in "Focus Mode"</source>
-      <translation type="unfinished"/>
+      <translation>Montre l'objectif d'écriture en "mode sans distraction"</translation>
     </message>
     <message>
       <location filename="../novelwriter/dialogs/preferences.py"/>
       <source>Keeps the goal progress in the status bar.</source>
-      <translation type="unfinished"/>
+      <translation>Conserve la progression vers l'objectif dans la barre d'état.</translation>
     </message>
     <message>
       <location filename="../novelwriter/dialogs/preferences.py"/>
@@ -3288,7 +3288,7 @@
     <message>
       <location filename="../novelwriter/dialogs/preferences.py"/>
       <source>Makes them stand out in the project tree.</source>
-      <translation>Les mettre en évidence dans l'arborescence du projet.</translation>
+      <translation>Les met en évidence dans l'arborescence du projet.</translation>
     </message>
     <message>
       <location filename="../novelwriter/dialogs/preferences.py"/>
@@ -3453,7 +3453,7 @@
     <message>
       <location filename="../novelwriter/dialogs/preferences.py"/>
       <source>Tab size</source>
-      <translation type="unfinished"/>
+      <translation>Taille de tabulation</translation>
     </message>
     <message>
       <location filename="../novelwriter/dialogs/preferences.py"/>
@@ -3533,7 +3533,7 @@
     <message>
       <location filename="../novelwriter/dialogs/preferences.py"/>
       <source>Shows the line of the cursor in a different background colour.</source>
-      <translation type="unfinished"/>
+      <translation>Montre dans une autre couleur la ligne où se trouve le curseur.</translation>
     </message>
     <message>
       <location filename="../novelwriter/dialogs/preferences.py"/>
@@ -3823,17 +3823,17 @@
     <message>
       <location filename="../novelwriter/dialogs/preferences.py"/>
       <source>More</source>
-      <translation type="unfinished"/>
+      <translation>Plus</translation>
     </message>
     <message>
       <location filename="../novelwriter/dialogs/preferences.py"/>
       <source>Advanced</source>
-      <translation type="unfinished"/>
+      <translation>Paramètres avancés</translation>
     </message>
     <message>
       <location filename="../novelwriter/dialogs/preferences.py"/>
       <source>Use Unix line endings for all project files</source>
-      <translation type="unfinished"/>
+      <translation>Utiliser des fins de ligne Unix pour tous les fichiers du projet</translation>
     </message>
     <message>
       <location filename="../novelwriter/dialogs/preferences.py"/>
@@ -4076,12 +4076,12 @@
     <message>
       <location filename="../novelwriter/gui/sidebar.py"/>
       <source>Project Tree View</source>
-      <translation>Vue de l'arborescence du projet</translation>
+      <translation>Vue arborescente du projet</translation>
     </message>
     <message>
       <location filename="../novelwriter/gui/sidebar.py"/>
       <source>Novel Tree View</source>
-      <translation>Vue de l'arborescence du roman</translation>
+      <translation>Vue arborescente du roman</translation>
     </message>
     <message>
       <location filename="../novelwriter/gui/sidebar.py"/>
@@ -4091,7 +4091,7 @@
     <message>
       <location filename="../novelwriter/gui/sidebar.py"/>
       <source>Story View</source>
-      <translation type="unfinished"/>
+      <translation>Vue de l'histoire</translation>
     </message>
     <message>
       <location filename="../novelwriter/gui/sidebar.py"/>
@@ -4119,12 +4119,12 @@
     <message>
       <location filename="../novelwriter/story/storyviewbase.py"/>
       <source>Name</source>
-      <translation type="unfinished">Nom</translation>
+      <translation>Nom</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storyviewbase.py"/>
       <source>Do you want to save your changes to '{0}'?</source>
-      <translation type="unfinished">Voulez-vous enregistrer vos modifications à «{0}»?</translation>
+      <translation>Voulez-vous enregistrer vos modifications à «{0}»?</translation>
     </message>
   </context>
   <context>
@@ -4132,82 +4132,82 @@
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Story View</source>
-      <translation type="unfinished"/>
+      <translation>Vue de l'histoire</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Export the story view data</source>
-      <translation type="unfinished"/>
+      <translation>Exporter les données de la vue de l'histoire</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Manage Views</source>
-      <translation type="unfinished"/>
+      <translation>Gérer les vues</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Add a new view</source>
-      <translation type="unfinished"/>
+      <translation>Ajouter une nouvelle vue</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Delete current view</source>
-      <translation type="unfinished"/>
+      <translation>Supprimer la vue courante</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Duplicate current view</source>
-      <translation type="unfinished"/>
+      <translation>Dupliquer la vue courante</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Edit current view</source>
-      <translation type="unfinished"/>
+      <translation>Modifier la vue courante</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Refresh</source>
-      <translation type="unfinished">Mettre à jour</translation>
+      <translation>Mettre à jour</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Refresh current view</source>
-      <translation type="unfinished"/>
+      <translation>Rafraîchir la vue courante</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Highlight Reference</source>
-      <translation type="unfinished"/>
+      <translation>Surligner la référence</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Delete view '{0}'?</source>
-      <translation type="unfinished"/>
+      <translation>Supprimer la vue '{0}' ?</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Save Outline As</source>
-      <translation type="unfinished">Enregistrer le résumé sous</translation>
+      <translation>Enregistrer le résumé sous</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Title</source>
-      <translation type="unfinished">Titre</translation>
+      <translation>Titre</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Document</source>
-      <translation type="unfinished">Document</translation>
+      <translation>Document</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Line</source>
-      <translation type="unfinished">Ligne</translation>
+      <translation>Ligne</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Status</source>
-      <translation type="unfinished">État</translation>
+      <translation>État</translation>
     </message>
   </context>
   <context>
@@ -4469,17 +4469,17 @@
     <message>
       <location filename="../novelwriter/core/project.py"/>
       <source>This project is a backup copy. Do you want to make it a separate project so novelWriter can tell it apart from the original?</source>
-      <translation type="unfinished"/>
+      <translation>Ce projet est uen copie de sauvegarde. Voulez-vous en faire un projet séparé pour que novelWriter puisse le distinguer de l'original ?</translation>
     </message>
     <message>
       <location filename="../novelwriter/core/project.py"/>
       <source>Backup from: {0}</source>
-      <translation type="unfinished"/>
+      <translation>Sauvegarde de : {0}</translation>
     </message>
     <message>
       <location filename="../novelwriter/core/project.py"/>
       <source>This project appears to be a copy of another project. It was either copied outside of novelWriter, or is a backup copy. Do you want to make it a separate project so novelWriter can tell them apart?</source>
-      <translation type="unfinished"/>
+      <translation>Ce projet semble être une copie d'un autre projet. Soit il a été copié hors de novelWriter, soit c'est une copie de sauvegarde. Voulez-vous en faire un projet séparé pour que novelWriter puisse les distinguer ?</translation>
     </message>
     <message>
       <location filename="../novelwriter/core/project.py"/>
@@ -4585,7 +4585,7 @@
     <message>
       <location filename="../novelwriter/models/outlinemodel.py"/>
       <source>Page {0}</source>
-      <translation type="unfinished"/>
+      <translation>Page {0}</translation>
     </message>
   </context>
   <context>
@@ -4696,7 +4696,7 @@
     <message>
       <location filename="../novelwriter/models/searchmodel.py"/>
       <source>{0} matches</source>
-      <translation type="unfinished"/>
+      <translation>{0} correspondances</translation>
     </message>
   </context>
   <context>
@@ -4767,7 +4767,7 @@
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>Characters, no spaces</source>
-      <translation>Signes, espaces exclus</translation>
+      <translation>Signes, espaces non compris</translation>
     </message>
     <message>
       <location filename="../novelwriter/constants.py"/>
@@ -4777,7 +4777,7 @@
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>Characters in headings, no spaces</source>
-      <translation>Signes dans les titres, espaces exclus</translation>
+      <translation>Signes dans les titres, espaces non compris</translation>
     </message>
     <message>
       <location filename="../novelwriter/constants.py"/>
@@ -4815,127 +4815,127 @@
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Outline</source>
-      <translation type="unfinished">Plan</translation>
+      <translation>Plan</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Appearance</source>
-      <translation type="unfinished">Apparence</translation>
+      <translation>Apparence</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Use syntax colours</source>
-      <translation type="unfinished"/>
+      <translation>Utiliser des couleurs pour la syntaxe</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Row height</source>
-      <translation type="unfinished"/>
+      <translation>Hauteur des rangées</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Include sub-heading counts</source>
-      <translation type="unfinished"/>
+      <translation>Inclure les totaux de sous-titres</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Show document status</source>
-      <translation type="unfinished"/>
+      <translation>Montrer l'état du document</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Show icons for comment types</source>
-      <translation type="unfinished"/>
+      <translation>Montrer les icônes pour les types de commentaires</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Show icons for reference types</source>
-      <translation type="unfinished"/>
+      <translation>Montrer les icônes pour les types de références</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Join comments of the same type</source>
-      <translation type="unfinished"/>
+      <translation>Fusionner les commentaires de même type</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Documents</source>
-      <translation type="unfinished"/>
+      <translation>Documents</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Show partitions</source>
-      <translation type="unfinished"/>
+      <translation>Montrer les parties</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Show chapters</source>
-      <translation type="unfinished"/>
+      <translation>Montrer les chapitres</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Show scenes</source>
-      <translation type="unfinished"/>
+      <translation>Montrer les scènes</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Show sections</source>
-      <translation type="unfinished"/>
+      <translation>Montrer les sections</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Show inactive partitions</source>
-      <translation type="unfinished"/>
+      <translation>Montrer les parties inactives</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Progression</source>
-      <translation type="unfinished"/>
+      <translation>Progression</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Show story progression</source>
-      <translation type="unfinished"/>
+      <translation>Montrer la progression de l'histoire</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Count per page</source>
-      <translation type="unfinished"/>
+      <translation>Total par page</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Clear double page</source>
-      <translation type="unfinished"/>
+      <translation>Effacer les doubles pages</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Relative to project target</source>
-      <translation type="unfinished"/>
+      <translation>Relativement à l'objectif du projet</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Columns</source>
-      <translation type="unfinished"/>
+      <translation>Colonnes</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Characters</source>
-      <translation type="unfinished">Signes</translation>
+      <translation>Personnages</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Plot</source>
-      <translation type="unfinished">Intrigue</translation>
+      <translation>Intrigue</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>World</source>
-      <translation type="unfinished"/>
+      <translation>Monde</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Comments</source>
-      <translation type="unfinished">Commentaires</translation>
+      <translation>Commentaires</translation>
     </message>
   </context>
   <context>
@@ -4943,42 +4943,42 @@
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>characters</source>
-      <translation type="unfinished"/>
+      <translation>caractères</translation>
     </message>
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>words</source>
-      <translation type="unfinished"/>
+      <translation>mots</translation>
     </message>
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>lines</source>
-      <translation type="unfinished"/>
+      <translation>lignes</translation>
     </message>
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>px</source>
-      <translation type="unfinished">px</translation>
+      <translation>px</translation>
     </message>
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>pt</source>
-      <translation type="unfinished"/>
+      <translation>pt</translation>
     </message>
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>em</source>
-      <translation type="unfinished">em</translation>
+      <translation>cad.</translation>
     </message>
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>seconds</source>
-      <translation type="unfinished">secondes</translation>
+      <translation>secondes</translation>
     </message>
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>minutes</source>
-      <translation type="unfinished">minutes</translation>
+      <translation>minutes</translation>
     </message>
   </context>
   <context>
@@ -5024,42 +5024,42 @@
     <message>
       <location filename="../novelwriter/story/outline.py"/>
       <source>Column</source>
-      <translation type="unfinished"/>
+      <translation>Colonne</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/outline.py"/>
       <source>Columns</source>
-      <translation type="unfinished"/>
+      <translation>Colonnes</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/outline.py"/>
       <source>Content</source>
-      <translation type="unfinished"/>
+      <translation>Contenu</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/outline.py"/>
       <source>Add to column</source>
-      <translation type="unfinished"/>
+      <translation>Ajouter à la colonne</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/outline.py"/>
       <source>Remove from column</source>
-      <translation type="unfinished"/>
+      <translation>Supprimer de la colonne</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/outline.py"/>
       <source>Rename column</source>
-      <translation type="unfinished"/>
+      <translation>Renommer la colonne</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/outline.py"/>
       <source>Add column</source>
-      <translation type="unfinished"/>
+      <translation>Ajouter une colonne</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/outline.py"/>
       <source>Remove column</source>
-      <translation type="unfinished"/>
+      <translation>Supprimer la colonne</translation>
     </message>
   </context>
   <context>
@@ -5484,7 +5484,7 @@
     <message>
       <location filename="../novelwriter/manuscript/manuscript.py"/>
       <source>Problems</source>
-      <translation type="unfinished"/>
+      <translation>Problèmes</translation>
     </message>
     <message>
       <location filename="../novelwriter/manuscript/manuscript.py"/>
@@ -5497,7 +5497,7 @@
     <message>
       <location filename="../novelwriter/manuscript/manuscript.py"/>
       <source>&lt;{0}&gt; in {1}</source>
-      <translation type="unfinished"/>
+      <translation>&lt;{0}&gt; dans {1}</translation>
     </message>
   </context>
   <context>
@@ -5538,7 +5538,7 @@
     <message>
       <location filename="../novelwriter/dialogs/projectsettings.py"/>
       <source>Ignore case for keywords</source>
-      <translation type="unfinished"/>
+      <translation>Ignorer MAJ/min pour les mots-clés</translation>
     </message>
     <message>
       <location filename="../novelwriter/dialogs/projectsettings.py"/>
@@ -5609,12 +5609,12 @@
     <message>
       <location filename="../novelwriter/dialogs/projectsettings.py"/>
       <source>Enable right-to-left text support</source>
-      <translation type="unfinished"/>
+      <translation>Activer le support pour les textes allant de droite à gauche</translation>
     </message>
     <message>
       <location filename="../novelwriter/dialogs/projectsettings.py"/>
       <source>Improves RTL text handling in editor and manuscript.</source>
-      <translation type="unfinished"/>
+      <translation>Améliore la gestion des textes allant de droite à gauche dans l'éditeur et le manuscrit.</translation>
     </message>
   </context>
   <context>
@@ -5773,7 +5773,7 @@
     <message>
       <location filename="../novelwriter/gui/projtree.py"/>
       <source>Rename to Heading</source>
-      <translation>Renommer comme en-tête</translation>
+      <translation>Renommer d'après le titre</translation>
     </message>
     <message>
       <location filename="../novelwriter/gui/projtree.py"/>
@@ -5907,7 +5907,7 @@
     <message>
       <location filename="../novelwriter/editor/viewerpanel.py"/>
       <source>Uses</source>
-      <translation type="unfinished"/>
+      <translation>Utilisations</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/viewerpanel.py"/>

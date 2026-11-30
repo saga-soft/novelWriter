@@ -236,7 +236,7 @@
     <message>
       <location filename="../novelwriter/manuscript/buildsettings.py"/>
       <source>List</source>
-      <translation type="unfinished">Llista</translation>
+      <translation>Llista</translation>
     </message>
     <message>
       <location filename="../novelwriter/manuscript/buildsettings.py"/>
@@ -655,7 +655,7 @@
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>Note</source>
-      <translation type="unfinished">Anotació</translation>
+      <translation>Anotació</translation>
     </message>
     <message>
       <location filename="../novelwriter/constants.py"/>
@@ -1589,52 +1589,52 @@
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>Show/Hide Viewer Panel</source>
-      <translation type="unfinished">Mostra/amaga el panell de visualització</translation>
+      <translation>Mostra/amaga el panell de visualització</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>Options</source>
-      <translation type="unfinished">Opcions</translation>
+      <translation>Opcions</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>Zoom Out</source>
-      <translation type="unfinished">Reduir</translation>
+      <translation>Reduir</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>Reset Zoom</source>
-      <translation type="unfinished">Restableix el zoom</translation>
+      <translation>Restableix el zoom</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>Zoom In</source>
-      <translation type="unfinished">Ampliar</translation>
+      <translation>Ampliar</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>Selected: {0}</source>
-      <translation type="unfinished">Seleccionat: {0}</translation>
+      <translation>Seleccionat: {0}</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>NORMAL</source>
-      <translation type="unfinished">NORMAL</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>INSERT</source>
-      <translation type="unfinished">INSERIR</translation>
+      <translation>INSERIR</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>VISUAL</source>
-      <translation type="unfinished">VISUAL</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>V-LINE</source>
-      <translation type="unfinished">V-LINE</translation>
+      <translation type="unfinished"/>
     </message>
   </context>
   <context>
@@ -1642,12 +1642,12 @@
     <message>
       <location filename="../novelwriter/editor/header.py"/>
       <source>Outline</source>
-      <translation type="unfinished">Estructura</translation>
+      <translation>Estructura</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/header.py"/>
       <source>Close</source>
-      <translation type="unfinished">Tancar</translation>
+      <translation>Tancar</translation>
     </message>
   </context>
   <context>
@@ -1691,27 +1691,27 @@
     <message>
       <location filename="../novelwriter/editor/docpanes.py"/>
       <source>Please open a document to import the text file into.</source>
-      <translation type="unfinished">Obri un document per a importar-hi el fitxer de text.</translation>
+      <translation>Obri un document per a importar-hi el fitxer de text.</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/docpanes.py"/>
       <source>Import File</source>
-      <translation type="unfinished">Importar fitxer</translation>
+      <translation>Importar fitxer</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/docpanes.py"/>
       <source>Could not read file. The file must be an existing text file.</source>
-      <translation type="unfinished">No s'ha pogut llegir el fitxer. El fitxer ha de ser un fitxer de text que existeixi.</translation>
+      <translation>No s'ha pogut llegir el fitxer. El fitxer ha de ser un fitxer de text que existeixi.</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/docpanes.py"/>
       <source>Importing the file will overwrite the current content of the document. Do you want to proceed?</source>
-      <translation type="unfinished">Importar el fitxer sobreescriurà el contingut actual del document. Continuar?</translation>
+      <translation>Importar el fitxer sobreescriurà el contingut actual del document. Continuar?</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/docpanes.py"/>
       <source>Could not find the reference for tag '{0}'. It either doesn't exist, or the index is out of date. The index can be updated from the Tools menu, or by pressing {1}.</source>
-      <translation type="unfinished">No s'ha pogut trobar la referència a l'etiqueta '{0}'. O no existeix o l'índex ha caducat. L'índex es pot actualitzar des del menú d'estris o prement {1}.</translation>
+      <translation>No s'ha pogut trobar la referència a l'etiqueta '{0}'. O no existeix o l'índex ha caducat. L'índex es pot actualitzar des del menú d'estris o prement {1}.</translation>
     </message>
   </context>
   <context>
@@ -1842,17 +1842,17 @@
     <message>
       <location filename="../novelwriter/editor/edittoolbar.py"/>
       <source>Align Left</source>
-      <translation type="unfinished">Justifica a l'esquerra</translation>
+      <translation>Justifica a l'esquerra</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/edittoolbar.py"/>
       <source>Align Centre</source>
-      <translation type="unfinished">Justifica al centre</translation>
+      <translation>Justifica al centre</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/edittoolbar.py"/>
       <source>Align Right</source>
-      <translation type="unfinished">Justifica a la dreta</translation>
+      <translation>Justifica a la dreta</translation>
     </message>
   </context>
   <context>
@@ -3075,7 +3075,7 @@
     <message>
       <location filename="../novelwriter/story/outline.py"/>
       <source>General</source>
-      <translation type="unfinished">General</translation>
+      <translation type="unfinished"/>
     </message>
   </context>
   <context>
@@ -4119,12 +4119,12 @@
     <message>
       <location filename="../novelwriter/story/storyviewbase.py"/>
       <source>Name</source>
-      <translation type="unfinished">Nom</translation>
+      <translation>Nom</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storyviewbase.py"/>
       <source>Do you want to save your changes to '{0}'?</source>
-      <translation type="unfinished">Vol desar els canvis a '{0}'?</translation>
+      <translation>Vol desar els canvis a '{0}'?</translation>
     </message>
   </context>
   <context>
@@ -4167,7 +4167,7 @@
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Refresh</source>
-      <translation type="unfinished">Actualitzar</translation>
+      <translation>Actualitzar</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
@@ -4187,27 +4187,27 @@
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Save Outline As</source>
-      <translation type="unfinished">Desa l'estructura com a</translation>
+      <translation>Desa l'estructura com a</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Title</source>
-      <translation type="unfinished">Títol</translation>
+      <translation>Títol</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Document</source>
-      <translation type="unfinished">Document</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Line</source>
-      <translation type="unfinished">Línia</translation>
+      <translation>Línia</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Status</source>
-      <translation type="unfinished">Estat</translation>
+      <translation>Estat</translation>
     </message>
   </context>
   <context>
@@ -4815,12 +4815,12 @@
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Outline</source>
-      <translation type="unfinished">Estructura</translation>
+      <translation>Estructura</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Appearance</source>
-      <translation type="unfinished">Aspecte</translation>
+      <translation>Aspecte</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
@@ -4920,12 +4920,12 @@
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Characters</source>
-      <translation type="unfinished">Caràcters</translation>
+      <translation>Caràcters</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Plot</source>
-      <translation type="unfinished">Trama</translation>
+      <translation>Trama</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
@@ -4935,7 +4935,7 @@
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Comments</source>
-      <translation type="unfinished">Comentaris</translation>
+      <translation>Comentaris</translation>
     </message>
   </context>
   <context>
@@ -4958,7 +4958,7 @@
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>px</source>
-      <translation type="unfinished">px</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/constants.py"/>
@@ -4968,17 +4968,17 @@
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>em</source>
-      <translation type="unfinished">em</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>seconds</source>
-      <translation type="unfinished">segons</translation>
+      <translation>segons</translation>
     </message>
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>minutes</source>
-      <translation type="unfinished">minuts</translation>
+      <translation>minuts</translation>
     </message>
   </context>
   <context>

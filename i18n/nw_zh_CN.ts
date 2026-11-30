@@ -236,7 +236,7 @@
     <message>
       <location filename="../novelwriter/manuscript/buildsettings.py"/>
       <source>List</source>
-      <translation type="unfinished">列表</translation>
+      <translation>列表</translation>
     </message>
     <message>
       <location filename="../novelwriter/manuscript/buildsettings.py"/>
@@ -655,7 +655,7 @@
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>Note</source>
-      <translation type="unfinished">笔记</translation>
+      <translation>笔记</translation>
     </message>
     <message>
       <location filename="../novelwriter/constants.py"/>
@@ -1589,12 +1589,12 @@
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>Show/Hide Viewer Panel</source>
-      <translation type="unfinished">显示/隐藏查看器面板</translation>
+      <translation>显示/隐藏查看器面板</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>Options</source>
-      <translation type="unfinished">选项</translation>
+      <translation>选项</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
@@ -1614,27 +1614,27 @@
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>Selected: {0}</source>
-      <translation type="unfinished">已选中: {0}</translation>
+      <translation>已选中: {0}</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>NORMAL</source>
-      <translation type="unfinished">NORMAL</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>INSERT</source>
-      <translation type="unfinished">INSERT</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>VISUAL</source>
-      <translation type="unfinished">VISUAL</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>V-LINE</source>
-      <translation type="unfinished">V-LINE</translation>
+      <translation type="unfinished"/>
     </message>
   </context>
   <context>
@@ -1642,12 +1642,12 @@
     <message>
       <location filename="../novelwriter/editor/header.py"/>
       <source>Outline</source>
-      <translation type="unfinished">提纲</translation>
+      <translation>提纲</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/header.py"/>
       <source>Close</source>
-      <translation type="unfinished">关闭</translation>
+      <translation>关闭</translation>
     </message>
   </context>
   <context>
@@ -1691,27 +1691,27 @@
     <message>
       <location filename="../novelwriter/editor/docpanes.py"/>
       <source>Please open a document to import the text file into.</source>
-      <translation type="unfinished">请打开一个文档以将文本文件导入其中。</translation>
+      <translation>请打开一个文档以将文本文件导入其中。</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/docpanes.py"/>
       <source>Import File</source>
-      <translation type="unfinished">导入文件</translation>
+      <translation>导入文件</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/docpanes.py"/>
       <source>Could not read file. The file must be an existing text file.</source>
-      <translation type="unfinished">无法读取文件，文件须为已存在的文本文件。</translation>
+      <translation>无法读取文件，文件须为已存在的文本文件。</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/docpanes.py"/>
       <source>Importing the file will overwrite the current content of the document. Do you want to proceed?</source>
-      <translation type="unfinished">导入文件将覆盖文档的当前内容。 您要继续吗？</translation>
+      <translation>导入文件将覆盖文档的当前内容。 您要继续吗？</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/docpanes.py"/>
       <source>Could not find the reference for tag '{0}'. It either doesn't exist, or the index is out of date. The index can be updated from the Tools menu, or by pressing {1}.</source>
-      <translation type="unfinished">无法找到标签 {0} 的引用. 因为不存在或者索引已经过期。索引可在工具菜单或按 {1} 进行更新。</translation>
+      <translation>无法找到标签 {0} 的引用. 因为不存在或者索引已经过期。索引可在工具菜单或按 {1} 进行更新。</translation>
     </message>
   </context>
   <context>
@@ -1842,17 +1842,17 @@
     <message>
       <location filename="../novelwriter/editor/edittoolbar.py"/>
       <source>Align Left</source>
-      <translation type="unfinished">左对齐</translation>
+      <translation>左对齐</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/edittoolbar.py"/>
       <source>Align Centre</source>
-      <translation type="unfinished">居中</translation>
+      <translation>居中</translation>
     </message>
     <message>
       <location filename="../novelwriter/editor/edittoolbar.py"/>
       <source>Align Right</source>
-      <translation type="unfinished">右对齐</translation>
+      <translation>右对齐</translation>
     </message>
   </context>
   <context>
@@ -3075,7 +3075,7 @@
     <message>
       <location filename="../novelwriter/story/outline.py"/>
       <source>General</source>
-      <translation type="unfinished">通用</translation>
+      <translation>通用</translation>
     </message>
   </context>
   <context>
@@ -4119,12 +4119,12 @@
     <message>
       <location filename="../novelwriter/story/storyviewbase.py"/>
       <source>Name</source>
-      <translation type="unfinished">名称</translation>
+      <translation>名称</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storyviewbase.py"/>
       <source>Do you want to save your changes to '{0}'?</source>
-      <translation type="unfinished">您想要将您的更改保存到'{0}'吗？</translation>
+      <translation>您想要将您的更改保存到'{0}'吗？</translation>
     </message>
   </context>
   <context>
@@ -4167,7 +4167,7 @@
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Refresh</source>
-      <translation type="unfinished">刷新</translation>
+      <translation>刷新</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
@@ -4187,27 +4187,27 @@
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Save Outline As</source>
-      <translation type="unfinished">大纲另存为</translation>
+      <translation>大纲另存为</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Title</source>
-      <translation type="unfinished">标题</translation>
+      <translation>标题</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Document</source>
-      <translation type="unfinished">文档</translation>
+      <translation>文档</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Line</source>
-      <translation type="unfinished">行</translation>
+      <translation>行</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Status</source>
-      <translation type="unfinished">状态</translation>
+      <translation>状态</translation>
     </message>
   </context>
   <context>
@@ -4815,12 +4815,12 @@
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Outline</source>
-      <translation type="unfinished">提纲</translation>
+      <translation>提纲</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Appearance</source>
-      <translation type="unfinished">外观配置</translation>
+      <translation>外观配置</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
@@ -4920,12 +4920,12 @@
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Characters</source>
-      <translation type="unfinished">字符数</translation>
+      <translation>字符数</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Plot</source>
-      <translation type="unfinished">情节</translation>
+      <translation>情节</translation>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
@@ -4935,7 +4935,7 @@
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Comments</source>
-      <translation type="unfinished">注释</translation>
+      <translation>注释</translation>
     </message>
   </context>
   <context>
@@ -4958,7 +4958,7 @@
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>px</source>
-      <translation type="unfinished">像素</translation>
+      <translation>像素</translation>
     </message>
     <message>
       <location filename="../novelwriter/constants.py"/>
@@ -4973,12 +4973,12 @@
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>seconds</source>
-      <translation type="unfinished">秒</translation>
+      <translation>秒</translation>
     </message>
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>minutes</source>
-      <translation type="unfinished">分钟</translation>
+      <translation>分钟</translation>
     </message>
   </context>
   <context>

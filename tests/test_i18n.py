@@ -111,7 +111,7 @@ def testGuiI18n_ProjectExport(language: str):
 
 @pytest.mark.base
 @pytest.mark.skipif(not TS_FILES, reason="No i18n Data")
-@pytest.mark.parametrize("tsFile", TS_FILES, ids=lambda p: p.stem)
+@pytest.mark.parametrize("tsFile", TS_FILES, ids=[p.stem for p in TS_FILES])
 def testGuiI18n_Placeholders(tsFile: Path):
     """Check that translations only use format fields present in the source."""
     formatter = string.Formatter()
