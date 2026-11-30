@@ -1,5 +1,60 @@
 # novelWriter Changelog
 
+## Version 2026.3 [2026-11-30]
+
+### Release Notes
+
+The 2026.3 release is based on the features added in 2026.3 Beta 1 and RC 1.
+
+See the website for complete [Release Notes](https://novelwriter.io/releases/release_26_3.html).
+
+### Detailed Changelog
+
+**Bugfixes**
+
+* Fixed a bug in the project tree where dragging an item downwards to a position before the last
+  entry would drop it one position too far down. By @vkbo. Issue #3163. PR #3165.
+* Fixed a crash in the Project Search tool when entering an invalid regular expression. The search
+  text is now shown in the error colour instead, as in the editor search. The editor is also no
+  longer saved before a search unless its content has changed. By @vkbo. Issue #3168. PR #3169.
+* Fixed the size hint of the recent projects list on the Welcome dialog, which caused the project
+  icons to be misplaced when resizing the dialog. By @vkbo. Issue #3157. PR #3161.
+
+**Features**
+
+* Added Gruvbox Light and Dark themes. By @sobjey9 and @HeyMyian. Issue #3124. PR #3160.
+
+**Improvements**
+
+* The Templates, Archive and Trash root folders no longer have a status icon, and any previously
+  set icon is cleared. Documents created from a template now copy its status and importance, and
+  the Placeholder Text tool remembers its settings between uses. By @vkbo. Issue #3170. PR #3173.
+
+**User Interface**
+
+* The default icon theme is now Fluent UI Regular, and the Fluent UI and Lucide icon themes have
+  been updated to their latest versions. By @vkbo. Issue #3170. PR #3172.
+
+**Documentation**
+
+* The documentation has been updated with the changes for 2026.3, as well as some missing from
+  2026.2. Outdated sections have been revised, and all screenshots have been regenerated. By
+  @vkbo. Issue #3159. PR #3171.
+
+**Internationalisation**
+
+* Added a Ukrainian translation. By @foresle. PR #3164.
+* The Norwegian, Japanese, German, French, Italian and Polish translations have been updated.
+  Translations are contributed via [Crowdin](https://crowdin.com/project/novelwriter).
+  PRs #3156 and #3174.
+
+**Code Maintenance**
+
+* Added a test that checks all translated strings contain the correct format placeholders, as a
+  malformed translation can crash the application. By @vkbo. PR #3166.
+
+----
+
 ## Version 2026.3 RC 1 [2026-11-15]
 
 ### Release Notes
