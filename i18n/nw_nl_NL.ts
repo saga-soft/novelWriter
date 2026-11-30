@@ -236,7 +236,7 @@
     <message>
       <location filename="../novelwriter/manuscript/buildsettings.py"/>
       <source>List</source>
-      <translation type="unfinished">Lijst</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/manuscript/buildsettings.py"/>
@@ -655,7 +655,7 @@
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>Note</source>
-      <translation type="unfinished">Notitie</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/constants.py"/>
@@ -1589,12 +1589,12 @@
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>Show/Hide Viewer Panel</source>
-      <translation type="unfinished">Toon/Verberg Overzichtspaneel</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>Options</source>
-      <translation type="unfinished">Opties</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
@@ -1614,27 +1614,27 @@
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>Selected: {0}</source>
-      <translation type="unfinished">Geselecteerd: {0}</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>NORMAL</source>
-      <translation type="unfinished">NORMAAL</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>INSERT</source>
-      <translation type="unfinished">INVOEGEN</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>VISUAL</source>
-      <translation type="unfinished">VISUEEL</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/editor/footer.py"/>
       <source>V-LINE</source>
-      <translation type="unfinished">V-LIJN</translation>
+      <translation type="unfinished"/>
     </message>
   </context>
   <context>
@@ -1642,12 +1642,12 @@
     <message>
       <location filename="../novelwriter/editor/header.py"/>
       <source>Outline</source>
-      <translation type="unfinished">Samenvatting</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/editor/header.py"/>
       <source>Close</source>
-      <translation type="unfinished">Sluiten</translation>
+      <translation type="unfinished"/>
     </message>
   </context>
   <context>
@@ -1691,27 +1691,27 @@
     <message>
       <location filename="../novelwriter/editor/docpanes.py"/>
       <source>Please open a document to import the text file into.</source>
-      <translation type="unfinished">Open a.u.b. een document om het tekst bestand in te importeren.</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/editor/docpanes.py"/>
       <source>Import File</source>
-      <translation type="unfinished">Bestand Importeren</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/editor/docpanes.py"/>
       <source>Could not read file. The file must be an existing text file.</source>
-      <translation type="unfinished">Kon het bestand niet lezen. Het bestand moet een bestaand tekst bestand zijn.</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/editor/docpanes.py"/>
       <source>Importing the file will overwrite the current content of the document. Do you want to proceed?</source>
-      <translation type="unfinished">Het importeren van het bestand overschrijft de huidige inhoud van het document. Wilt u doorgaan?</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/editor/docpanes.py"/>
       <source>Could not find the reference for tag '{0}'. It either doesn't exist, or the index is out of date. The index can be updated from the Tools menu, or by pressing {1}.</source>
-      <translation type="unfinished">Kon de verwijzing voor label '{0}' niet vinden. Het bestaat niet, of de index is verouderd. De index kan worden bijgewerkt in het Hulpmiddelen menu, of door op {1} te drukken.</translation>
+      <translation type="unfinished"/>
     </message>
   </context>
   <context>
@@ -1842,17 +1842,17 @@
     <message>
       <location filename="../novelwriter/editor/edittoolbar.py"/>
       <source>Align Left</source>
-      <translation type="unfinished">Links Uitlijnen</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/editor/edittoolbar.py"/>
       <source>Align Centre</source>
-      <translation type="unfinished">Centreren</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/editor/edittoolbar.py"/>
       <source>Align Right</source>
-      <translation type="unfinished">Rechts Uitlijnen</translation>
+      <translation type="unfinished"/>
     </message>
   </context>
   <context>
@@ -3075,7 +3075,7 @@
     <message>
       <location filename="../novelwriter/story/outline.py"/>
       <source>General</source>
-      <translation type="unfinished">Algemeen</translation>
+      <translation type="unfinished"/>
     </message>
   </context>
   <context>
@@ -4119,12 +4119,12 @@
     <message>
       <location filename="../novelwriter/story/storyviewbase.py"/>
       <source>Name</source>
-      <translation type="unfinished">Naam</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/story/storyviewbase.py"/>
       <source>Do you want to save your changes to '{0}'?</source>
-      <translation type="unfinished">Wilt u de wijzigingen opslaan in '{0}'?</translation>
+      <translation type="unfinished"/>
     </message>
   </context>
   <context>
@@ -4167,7 +4167,7 @@
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Refresh</source>
-      <translation type="unfinished">Verversen</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
@@ -4187,27 +4187,27 @@
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Save Outline As</source>
-      <translation type="unfinished">Sla Samenvatting op Als</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Title</source>
-      <translation type="unfinished">Titel</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Document</source>
-      <translation type="unfinished">Document</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Line</source>
-      <translation type="unfinished">Regel</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/story/storyview.py"/>
       <source>Status</source>
-      <translation type="unfinished">Status</translation>
+      <translation type="unfinished"/>
     </message>
   </context>
   <context>
@@ -4815,12 +4815,12 @@
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Outline</source>
-      <translation type="unfinished">Samenvatting</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Appearance</source>
-      <translation type="unfinished">Uiterlijk</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
@@ -4920,12 +4920,12 @@
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Characters</source>
-      <translation type="unfinished">Tekens</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Plot</source>
-      <translation type="unfinished">Plot</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
@@ -4935,7 +4935,7 @@
     <message>
       <location filename="../novelwriter/story/storysettings.py"/>
       <source>Comments</source>
-      <translation type="unfinished">Opmerkingen</translation>
+      <translation type="unfinished"/>
     </message>
   </context>
   <context>
@@ -4958,7 +4958,7 @@
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>px</source>
-      <translation type="unfinished">px</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/constants.py"/>
@@ -4973,12 +4973,12 @@
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>seconds</source>
-      <translation type="unfinished">seconden</translation>
+      <translation type="unfinished"/>
     </message>
     <message>
       <location filename="../novelwriter/constants.py"/>
       <source>minutes</source>
-      <translation type="unfinished">minuten</translation>
+      <translation type="unfinished"/>
     </message>
   </context>
   <context>
