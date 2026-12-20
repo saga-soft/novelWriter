@@ -43,6 +43,11 @@ on:
         description: "Linux Mint 22 (Wilma)"
         type: boolean
         default: true
+      mint27:
+        required: false
+        description: "Linux Mint 27 (Adrien)"
+        type: boolean
+        default: true
 
 jobs:
   buildAssets:
@@ -142,6 +147,22 @@ jobs:
       image: linuxmintd/mint22-amd64
     secrets: inherit
     if: ${{ inputs.mint22 }}
+    permissions:
+      id-token: write
+      contents: read
+
+  buildAndPublish-Mint27:
+    name: Linux Mint 27 (Adrien)
+    needs: buildAssets
+    uses: ./.github/workflows/part_debian.yml
+    with:
+      publish: ${{ inputs.publish }}
+      build_number: ${{ inputs.build_number }}
+      codename: wilma
+      family: linuxmint
+      image: linuxmintd/mint27-amd64
+    secrets: inherit
+    if: ${{ inputs.mint27 }}
     permissions:
       id-token: write
       contents: read
