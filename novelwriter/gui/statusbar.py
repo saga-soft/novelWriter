@@ -34,7 +34,7 @@ from PyQt6.QtWidgets import QApplication, QHBoxLayout, QLabel, QStatusBar, QWidg
 from novelwriter import CONFIG, SHARED
 from novelwriter.common import formatPercent, formatTime, languageName
 from novelwriter.constants import nwConst, nwLabels, nwStats, trConst, trStats
-from novelwriter.extensions.modified import NClickableLabel, NFlatIconButton
+from novelwriter.extensions.modified import NClickableLabel, NElideLabel, NFlatIconButton
 from novelwriter.extensions.progressbars import NColorRangeProgress
 from novelwriter.extensions.statusled import StatusLED
 
@@ -387,7 +387,7 @@ class _MessageWidget(QWidget):
     def __init__(self, parent: QWidget) -> None:
         super().__init__(parent)
         self._icon = QLabel(self)
-        self._text = QLabel(self)
+        self._text = NElideLabel(self)
 
         self._layout = QHBoxLayout()
         self._layout.addWidget(self._icon)
@@ -402,6 +402,7 @@ class _MessageWidget(QWidget):
         icon = severity.replace("warning", "warn")
         self._icon.setPixmap(SHARED.theme.getPixmap(f"alert_{icon}:{severity}", iSz, iSz))
         self._text.setText(message)
+        self._text.setToolTip(message)
         QTimer.singleShot(timeout, self.clearMessage)
 
     @pyqtSlot()
@@ -409,3 +410,4 @@ class _MessageWidget(QWidget):
         """Clear the current status bar message and icon."""
         self._icon.clear()
         self._text.clear()
+        self._text.setToolTip("")

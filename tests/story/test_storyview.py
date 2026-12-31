@@ -531,6 +531,35 @@ def testStoryView_Highlight(qtbot: QtBot, nwGUI: GuiMain, prjLipsum: Path):
 
 
 @pytest.mark.gui
+def testStoryView_ToolbarWrap(qtbot: QtBot, nwGUI: GuiMain):
+    """Test that the toolbar wraps on narrow windows, see #3185."""
+    storyView = nwGUI.storyView
+    nwGUI.changeView(nwView.STORY)
+
+    def sectionRows() -> list[int]:
+        boxes = (storyView.storyBox, storyView.manageBox, storyView.highlightBox)
+        return [box.geometry().y() for box in boxes]
+
+    # The toolbar doesn't restrict the main window width
+    fullWidth = storyView.topBox.sizeHint().width()
+    assert storyView.minimumSizeHint().width() < nwGUI.splitMain.minimumSizeHint().width()
+    assert nwGUI.minimumSizeHint().width() < fullWidth
+
+    # On a wide window, all sections are on the same row
+    nwGUI.resize(fullWidth + 200, 800)
+    qtbot.waitUntil(lambda: len(set(sectionRows())) == 1)
+
+    # On a narrow window, they wrap and the tabs are moved down
+    nwGUI.resize(nwGUI.minimumSizeHint().width(), 800)
+    qtbot.waitUntil(lambda: len(set(sectionRows())) > 1)
+    assert sectionRows() == sorted(sectionRows())
+    assert storyView.tabMain.y() > storyView.highlightBox.geometry().bottom()
+    assert storyView.tabMain.height() > 400
+
+    # qtbot.stop()
+
+
+@pytest.mark.gui
 def testStoryView_BaseClass(qtbot: QtBot, nwGUI: GuiMain):
     """Test the story view base class."""
     settings = OutlineViewSettings()
