@@ -302,7 +302,7 @@ class ToQTextDocument(Tokenizer):
         self._blockFmt.setTopMargin(self._mText[0])
         self._blockFmt.setBottomMargin(self._mText[1])
         if not self._isRTL:
-            self._blockFmt.setAlignment(QtAlignAbsolute)
+            self._blockFmt.setAlignment(QtAlignAbsolute | QtAlignLeft)  # See #3183
         self._blockFmt.setLineHeight(100.0 * self._lineHeight, QtPropLineHeight)
 
         self._charFmt.setBackground(QtTransparent)
