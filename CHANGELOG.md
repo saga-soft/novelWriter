@@ -1,5 +1,34 @@
 # novelWriter Changelog
 
+## Version 2026.3.1 [2026-12-31]
+
+### Release Notes
+
+This is a patch release that fixes text being cut off at the right margin in PDF manuscripts when a
+line is indented with a tab, and allows the main window to be made much narrower again. It also
+adds packages for Linux Mint 27.
+
+See the website for complete [Release Notes](https://novelwriter.io/releases/release_26_3.html).
+
+### Detailed Changelog
+
+**Bugfixes**
+
+* Fixed a bug where lines indented with a tab would extend past the right margin and be cut off in
+  PDF manuscripts when the text had no alignment set. By @vkbo. Issue #3183. PR #3194.
+
+**User Interface**
+
+* The minimum width of the main window has been reduced from over 1000 pixels to around 500,
+  depending on font size. Long status bar messages are now truncated instead of forcing the window
+  wider, and the Story View toolbar wraps on narrow windows. By @vkbo. Issue #3185. PR #3196.
+
+**Packaging**
+
+* Added a package build for Linux Mint 27. By @vkbo and @chi-lambda. Issue #3191. PR #3195.
+
+----
+
 ## Version 2026.3 [2026-11-30]
 
 ### Release Notes
