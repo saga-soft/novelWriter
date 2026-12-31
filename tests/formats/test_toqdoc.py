@@ -24,7 +24,7 @@ from __future__ import annotations
 
 import pytest
 
-from PyQt6.QtCore import Qt
+from PyQt6.QtCore import QSizeF, Qt
 from PyQt6.QtGui import QTextBlock, QTextCharFormat, QTextCursor, QTextFormat, QTextLength, QTextListFormat
 
 from novelwriter import CONFIG
@@ -425,7 +425,7 @@ def testToQTextDocument_TextBlockFormats(mockGUI: MockGuiMain):
     block = doc.document.findBlockByNumber(4)
     assert block.text() == "Left Indent"
     bFmt = block.blockFormat()
-    assert bFmt.alignment() == QtAlignAbsolute
+    assert bFmt.alignment() == QtAlignAbsolute | QtAlignLeft
     assert bFmt.leftMargin() == doc._mIndent
     assert bFmt.rightMargin() == 0.0
 
@@ -433,7 +433,7 @@ def testToQTextDocument_TextBlockFormats(mockGUI: MockGuiMain):
     block = doc.document.findBlockByNumber(5)
     assert block.text() == "Right Indent"
     bFmt = block.blockFormat()
-    assert bFmt.alignment() == QtAlignAbsolute
+    assert bFmt.alignment() == QtAlignAbsolute | QtAlignLeft
     assert bFmt.leftMargin() == 0.0
     assert bFmt.rightMargin() == doc._mIndent
 
@@ -441,7 +441,7 @@ def testToQTextDocument_TextBlockFormats(mockGUI: MockGuiMain):
     block = doc.document.findBlockByNumber(6)
     assert block.text() == "Double Indent"
     bFmt = block.blockFormat()
-    assert bFmt.alignment() == QtAlignAbsolute
+    assert bFmt.alignment() == QtAlignAbsolute | QtAlignLeft
     assert bFmt.leftMargin() == doc._mIndent
     assert bFmt.rightMargin() == doc._mIndent
 
@@ -449,13 +449,35 @@ def testToQTextDocument_TextBlockFormats(mockGUI: MockGuiMain):
     block = doc.document.findBlockByNumber(7)
     assert block.text() == "Text Indent"
     bFmt = block.blockFormat()
-    assert bFmt.alignment() == QtAlignAbsolute
+    assert bFmt.alignment() == QtAlignAbsolute | QtAlignLeft
     assert bFmt.textIndent() == doc._tIndent
     assert bFmt.leftMargin() == 0.0
     assert bFmt.rightMargin() == 0.0
 
+    # Tab Indent, Issue #3183
+    # =======================
+    # The tab width must be included when wrapping lines
+
+    doc = ToQTextDocument(project)
+    doc.setTabSize(3.0)
+    doc.initDocument()
+    doc.document.setPageSize(QSizeF(400.0, 800.0))
+
+    doc._text = "\t" + "a bc " * 100 + "\n\n"
+    doc.tokenizeText()
+    doc.doConvert()
+    assert doc.document.pageCount() == 1  # Forces layout
+
+    block = doc.document.findBlockByNumber(0)
+    assert block.text().startswith("\ta bc")
+    layout = block.layout()
+    assert layout is not None
+    assert layout.lineCount() > 2
+    assert layout.lineAt(0).textLength() < layout.lineAt(1).textLength()
+
     # Right-to-Left
     # =============
+
     doc = ToQTextDocument(project)
     doc.setLanguage(None, True)
     doc.initDocument()
