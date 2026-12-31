@@ -57,6 +57,7 @@ from novelwriter.enum import nwStandardButton
 from novelwriter.types import (
     QtAlignCenter,
     QtAlignLeftMiddle,
+    QtElideRight,
     QtIconDisabled,
     QtIconNormal,
     QtIconOff,
@@ -608,6 +609,20 @@ class NClipLabel(QLabel):
     def minimumSizeHint(self) -> QSize:
         """Override the minimum size hint to allow clipping."""
         return QSize(10, super().minimumSizeHint().height())
+
+
+class NElideLabel(NClipLabel):
+    """Custom: Eliding QLabel.
+
+    A QLabel that elides text that doesn't fit.
+    """
+
+    def paintEvent(self, event: QPaintEvent) -> None:
+        """Draw the text elided to the available width."""
+        rect = self.contentsRect()
+        text = self.fontMetrics().elidedText(self.text(), QtElideRight, rect.width())
+        painter = QPainter(self)
+        painter.drawText(rect, self.alignment(), text)
 
 
 class NSplitterHandle(QSplitterHandle):

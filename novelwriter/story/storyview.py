@@ -39,6 +39,7 @@ from novelwriter.extensions.configlayout import NColorLabel
 from novelwriter.extensions.modified import NComboBox, NIconButton, NPushButton
 from novelwriter.extensions.novelselector import NovelSelector
 from novelwriter.extensions.tabwidget import NTabWidget
+from novelwriter.extensions.wraplayout import NWrapLayout
 from novelwriter.story.outline import GuiStoryOutlineView
 from novelwriter.story.storysettings import OutlineViewSettings, StoryViewCollection, StoryViewSettings
 from novelwriter.story.storyviewbase import GuiStorySettingsBase, GuiStoryViewBase
@@ -155,28 +156,39 @@ class GuiStoryView(QWidget):
             lineEdit.editingFinished.connect(self._highlightEditingFinished)
 
         # Assemble
-        self.topBox = QHBoxLayout()
-        self.topBox.addWidget(self.titleLabel)
-        self.topBox.addSpacing(8)
-        self.topBox.addWidget(self.novelValue)
-        self.topBox.addSpacing(8)
-        self.topBox.addWidget(self.exportData)
-        self.topBox.addSpacing(32)
-        self.topBox.addWidget(self.manageLabel)
-        self.topBox.addSpacing(8)
-        self.topBox.addWidget(self.addView)
-        self.topBox.addWidget(self.delView)
-        self.topBox.addWidget(self.copyView)
-        self.topBox.addWidget(self.editView)
-        self.topBox.addSpacing(8)
-        self.topBox.addWidget(self.refreshView)
-        self.topBox.addSpacing(32)
-        self.topBox.addWidget(self.highlightLabel)
-        self.topBox.addSpacing(8)
-        self.topBox.addWidget(self.highlightValue)
-        self.topBox.addStretch(1)
+        self.storyBox = QHBoxLayout()
+        self.storyBox.addWidget(self.titleLabel)
+        self.storyBox.addSpacing(8)
+        self.storyBox.addWidget(self.novelValue)
+        self.storyBox.addSpacing(8)
+        self.storyBox.addWidget(self.exportData)
+        self.storyBox.setContentsMargins(0, 0, 0, 0)
+        self.storyBox.setSpacing(4)
+
+        self.manageBox = QHBoxLayout()
+        self.manageBox.addWidget(self.manageLabel)
+        self.manageBox.addSpacing(8)
+        self.manageBox.addWidget(self.addView)
+        self.manageBox.addWidget(self.delView)
+        self.manageBox.addWidget(self.copyView)
+        self.manageBox.addWidget(self.editView)
+        self.manageBox.addSpacing(8)
+        self.manageBox.addWidget(self.refreshView)
+        self.manageBox.setContentsMargins(0, 0, 0, 0)
+        self.manageBox.setSpacing(4)
+
+        self.highlightBox = QHBoxLayout()
+        self.highlightBox.addWidget(self.highlightLabel)
+        self.highlightBox.addSpacing(8)
+        self.highlightBox.addWidget(self.highlightValue)
+        self.highlightBox.setContentsMargins(0, 0, 0, 0)
+        self.highlightBox.setSpacing(4)
+
+        self.topBox = NWrapLayout(32, 4)
+        self.topBox.addLayout(self.storyBox)
+        self.topBox.addLayout(self.manageBox)
+        self.topBox.addLayout(self.highlightBox)
         self.topBox.setContentsMargins(4, 4, 0, 0)
-        self.topBox.setSpacing(4)
 
         self.outerBox = QVBoxLayout()
         self.outerBox.addLayout(self.topBox)
