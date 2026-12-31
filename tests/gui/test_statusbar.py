@@ -220,7 +220,19 @@ def testGuiStatusBar_Main(
     # Set message
     status.messageBox.setMessage("Hi!", "info", 10000)
     assert status.messageBox._text.text() == "Hi!"
+    assert status.messageBox._text.toolTip() == "Hi!"
+    minWidth = status.minimumSizeHint().width()
+
+    # A long message doesn't change the minimum width, see #3185
+    message = "This is a long message. " * 20
+    status.messageBox.setMessage(message, "info", 10000)
+    assert status.messageBox._text.text() == message
+    assert status.messageBox._text.toolTip() == message
+    assert status.messageBox.sizeHint().width() > minWidth
+    assert status.minimumSizeHint().width() == minWidth
+
     status.messageBox.clearMessage()
     assert status.messageBox._text.text() == ""
+    assert status.messageBox._text.toolTip() == ""
 
     # qtbot.stop()

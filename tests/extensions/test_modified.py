@@ -26,7 +26,7 @@ from unittest.mock import Mock
 
 import pytest
 
-from PyQt6.QtCore import QEvent, QPoint, QPointF, QSize, Qt
+from PyQt6.QtCore import QEvent, QPoint, QPointF, QRect, QSize, Qt
 from PyQt6.QtGui import QCloseEvent, QFont, QKeyEvent, QMouseEvent, QStandardItem, QStandardItemModel, QWheelEvent
 from PyQt6.QtWidgets import QFontDialog, QSplitter, QWidget
 from pytestqt.qtbot import QtBot
@@ -37,6 +37,7 @@ from novelwriter.extensions.modified import (
     NComboBox,
     NDialog,
     NDoubleSpinBox,
+    NElideLabel,
     NFlatIconButton,
     NFlatIconTextButton,
     NFontDialog,
@@ -51,6 +52,7 @@ from novelwriter.extensions.modified import (
 )
 from novelwriter.guimain import GuiMain
 from novelwriter.types import (
+    QtElideRight,
     QtIconNormal,
     QtIconOff,
     QtIconOn,
@@ -333,6 +335,36 @@ def testNClickableLabel_Main(qtbot: QtBot):
     widget.setToolTip(None)
     assert widget.toolTip() == ""
     assert widget.accessibleName() == ""
+
+
+@pytest.mark.gui
+def testNElideLabel_Main(qtbot: QtBot):
+    """Test the NElideLabel class."""
+    text = "This is a long message that will not fit"
+    widget = NElideLabel(text)
+    qtbot.addWidget(widget)
+    size = widget.sizeHint()
+
+    # The minimum width is independent of the text
+    assert widget.minimumSizeHint().width() == 10
+    assert size.width() > 100
+
+    # The full text is drawn at the preferred size
+    widget.resize(size)
+    fullImage = widget.grab().toImage()
+    widget.resize(size.width() + 50, size.height())
+    assert widget.grab(QRect(QPoint(0, 0), size)).toImage() == fullImage
+
+    # When compressed, the text is drawn elided, but the value is unchanged
+    widget.resize(100, size.height())
+    elidedImage = widget.grab().toImage()
+    assert widget.text() == text
+    elided = widget.fontMetrics().elidedText(text, QtElideRight, 100)
+    assert elided != text
+    widget.setText(elided)
+    assert widget.grab().toImage() == elidedImage
+
+    # qtbot.stop()
 
 
 @pytest.mark.gui
