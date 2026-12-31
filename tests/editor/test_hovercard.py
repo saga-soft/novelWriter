@@ -151,6 +151,12 @@ def testGuiDocHoverCard_Widget(
     assert card.x() == area.left()
     card.setLayoutDirection(Qt.LayoutDirection.LeftToRight)
 
+    # Outside of any screen, the position is used as-is
+    offScreen = QPoint(area.right() + 5000, 50)
+    assert QGuiApplication.screenAt(offScreen) is None
+    card.showAt(offScreen, 400, 800)
+    assert card.x() == offScreen.x()
+
     # A scheduled hide is cancelled if the mouse enters the card first,
     # mirroring the grace period used when leaving the editor/viewer
     card.scheduleHide()
